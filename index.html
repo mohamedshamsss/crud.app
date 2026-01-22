@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <form >
+            <h1 class="text-center m-5 text-bg-info text-danger rounded-pill">MOHAMED SHAMS</h1>
+            <div class="mb-3">
+ <label for="productName">product Name</label>
+            <input type="" class="form-control" id="productName">
+            </div>
+              <div class="mb-3">
+ <label for="productImage">product Image</label>
+            <input type="file" class="form-control " id="productImage">
+            </div>
+             <div class="mb-3">
+ <label for="productPrice">product Price</label>
+            <input type="number" class="form-control" id="productPrice">
+            </div>
+             <div class="mb-3">
+ <label for="productCategory">product Category</label>
+            <select class="form-select" id="productCategory">
+                <option value="tv">tv</option>
+                <option value="Mobile">Mobile</option>
+                <option value="Labtop">Labtop</option>
+                <option value="Fanion">Fanion</option>
+            </select>
+            </div>
+            <div class="form-check form-switch mb-3">
+  <input class="form-check-input" type="checkbox" role="switch" id="productSale">
+  <label class="form-check-label" for="productSale">product Sale</label>
+</div>
+    <div class="mb-3">
+            <label for="productDescription">product Description</label>
+            <textarea type="" class="form-control" id="productDescription"></textarea>
+            </div>
+
+            <button id="addpro" onclick="addPorduct()" class="btn btn-outline-info" type="button">Add product</button>
+            <button style="display: none;" id="addedit" onclick="addEdit()" class="btn btn-outline-info" type="button">Add Edit</button>
+            <button onclick="clearForm()" class="btn btn-outline-danger" type="button">clear Form</button>
+        </form>
+<input onkeyup="search()" type="text" placeholder="search.........."  id="searchInput" class="form-control w-50 m-auto my-5">
+<table class="table text-center table-striped table-dark table-hover table-bordered border-danger">
+    <thead>
+        <tr>
+            <th>Index</th>
+            <th>product Image</th>
+            <th>product Name</th>
+            <th>product Price</th>
+            <th>product Category</th>
+             <th>product Sale</th>
+             <th>Description</th>
+            
+             <th>Update</th>
+             <th>Delete</th>
+        </tr>
+    </thead>
+    <tbody id="mydata">
+       
+         
+    </tbody>
+</table>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
